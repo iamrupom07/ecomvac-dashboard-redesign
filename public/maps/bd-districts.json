@@ -1,0 +1,69 @@
+export const BD_GEO_JSON = {
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Rangpur", "id": "RANG" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[88.8, 26.6], [89.9, 26.2], [89.5, 25.2], [89.0, 25.0], [88.5, 25.5], [88.8, 26.6]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Mymensingh", "id": "MYM" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[90.0, 25.2], [91.2, 25.2], [90.8, 24.2], [89.8, 24.2], [90.0, 25.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Sylhet", "id": "SYL" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[91.5, 25.2], [92.5, 25.0], [92.2, 23.8], [91.0, 24.0], [91.5, 25.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Rajshahi", "id": "RAJ" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[88.0, 25.2], [89.5, 25.0], [89.8, 24.0], [89.0, 23.8], [88.0, 24.5], [88.0, 25.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Dhaka", "id": "DHK" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[89.8, 24.2], [91.0, 24.0], [90.8, 22.8], [89.5, 23.0], [89.8, 24.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Khulna", "id": "KHU" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[88.8, 23.8], [89.8, 23.2], [89.5, 21.8], [89.0, 21.8], [88.8, 23.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Barisal", "id": "BAR" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[90.0, 23.0], [90.8, 22.8], [90.8, 21.8], [90.0, 21.8], [90.0, 23.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Chittagong", "id": "CHI" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[91.0, 24.0], [92.2, 23.8], [92.5, 20.8], [91.8, 21.5], [91.0, 24.0]]]
+      }
+    }
+  ]
+};
